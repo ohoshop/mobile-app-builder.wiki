@@ -5,7 +5,7 @@ Grocery app builder for Android and iOS devices. Now local grocery store owners 
 ![Grocery App Demo](http://www.ohoshop.in/wp-content/uploads/2016/05/grocery-4.png)
 ![Grocery App Sample](http://www.ohoshop.in/wp-content/uploads/2016/05/grocery-3.png)
 
-**Few features are: **
+Few features are:
 
 - Go mobile with Grocery app in just 24 hours
 
